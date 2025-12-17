@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrasi Seminar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        .container {
+            width: 700px;
+            margin: 30px auto;
+        }
+
+        h2 {
+            color: #1e90ff;
+            margin-bottom: 10px;
+        }
+
+        .form-box {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 20px;
+        }
+
+        .form-title {
+            background-color: #f0f0f0;
+            padding: 10px;
+            font-weight: bold;
+            margin: -20px -20px 20px -20px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            width: 140px;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="date"],
+        .form-group select {
+            width: 250px;
+            padding: 6px;
+        }
+
+        .gender input {
+            margin-left: 10px;
+        }
+
+        .btn {
+            background-color: #ddd;
+            border: none;
+            padding: 8px 30px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-left: 140px;
+        }
+
+        .caption {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Seminar Rembulan #1 Desember 2025</h2>
+
+    <div class="form-box">
+        <div class="form-title">Registrasi Seminar / Workshop</div>
+
+        <form>
+            <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>Tempat Lahir</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>Tanggal Lahir</label>
+                <input type="date" value="2016-05-12">
+            </div>
+
+            <div class="form-group gender">
+                <label>Gender</label>
+                <input type="radio" name="gender" checked> Laki-Laki
+                <input type="radio" name="gender"> Perempuan
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email">
+            </div>
+
+            <div class="form-group">
+                <label>Status Peserta</label>
+                <select>
+                    <option>Select</option>
+                    <option>Mahasiswa</option>
+                    <option>Umum</option>
+                    <option>Dosen</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">Daftar</button>
+        </form>
+    </div>
+
+    <div class="caption">
+        Gambar: Halaman Form Registrasi Seminar esem.com
+    </div>
+</div>
+
+</body>
+</html>

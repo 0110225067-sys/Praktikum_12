@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Create New Seminar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        .container {
+            width: 900px;
+            margin: 30px auto;
+        }
+
+        .form-box {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 20px;
+        }
+
+        .form-title {
+            background-color: #f0f0f0;
+            padding: 10px;
+            font-weight: bold;
+            margin: -20px -20px 20px -20px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            width: 150px;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 6px;
+            width: 350px;
+        }
+
+        .form-group textarea {
+            width: 600px;
+            height: 100px;
+            resize: vertical;
+        }
+
+        .short {
+            width: 200px !important;
+        }
+
+        .btn {
+            background-color: #2f80c2;
+            color: white;
+            border: none;
+            padding: 8px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-left: 150px;
+        }
+
+        .btn:hover {
+            background-color: #256aa5;
+        }
+
+        .caption {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="form-box">
+        <div class="form-title">Create New Seminar</div>
+
+        <form>
+            <div class="form-group">
+                <label>Kode</label>
+                <input type="text" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Nama Kegiatan</label>
+                <input type="text" style="width:600px;">
+            </div>
+
+            <div class="form-group">
+                <label>Tanggal Mulai</label>
+                <input type="date" value="2016-05-12" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Tanggal Akhir</label>
+                <input type="date" value="2016-05-12" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Biaya</label>
+                <input type="text" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Tempat</label>
+                <input type="text" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Latitude</label>
+                <input type="text" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Longitude</label>
+                <input type="text" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Jenis Kegiatan</label>
+                <select class="short">
+                    <option>Select</option>
+                    <option>Seminar</option>
+                    <option>Workshop</option>
+                    <option>Pelatihan</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>PIC</label>
+                <input type="text" class="short">
+            </div>
+
+            <div class="form-group">
+                <label>Deskripsi</label>
+                <textarea></textarea>
+            </div>
+
+            <button type="submit" class="btn">Simpan</button>
+        </form>
+    </div>
+
+    <div class="caption">
+        Gambar: Halaman Admin Create Seminar esem.com
+    </div>
+</div>
+
+</body>
+</html>
